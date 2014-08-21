@@ -2,11 +2,10 @@
 
 ## [Requirements](https://github.com/jonpitts/transformer/wiki/Requirements)
 
-## Installation
+## [Installation](https://github.com/jonpitts/transformer/wiki/Installation)
 
-## Software Operation
+## [Software Operation](https://github.com/jonpitts/transformer/wiki/Software-Operation)
 
-## Spreadsheet requirements
+## [FAQ](https://github.com/jonpitts/transformer/wiki/FAQ)
 
-## TODO
-
+## [TODO](https://github.com/jonpitts/transformer/wiki/TODO)
