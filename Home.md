@@ -2,7 +2,7 @@
 
 ## Requirements
   * Currently runs on nix systems.
-  * * Special setup needed for windows.
+    *  Special setup needed for windows.
 
 ## Installation
 
