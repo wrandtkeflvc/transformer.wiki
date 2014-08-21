@@ -18,5 +18,5 @@ Any particular xml file that adheres to the mods schema can be loaded into an on
 * There are several top level elements.
   * Some can be repeated. ex `<titleInfo>`
   * Some cannot. ex `<originInfo>`
-* There is a whole bunch of rules in fact.
+* There are a number of rules in fact.
   * [MODS specifics](http://www.loc.gov/standards/mods/userguide/generalapp.html)
