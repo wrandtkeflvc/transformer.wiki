@@ -8,7 +8,5 @@
 
 ## Spreadsheet requirements
 
-## Bugs
-
 ## TODO
 
