@@ -12,6 +12,10 @@
 * A hash of mods tag associations are definable per user and saved to the database.
 * User may reset tags to get new tag definitions and reset default associations
 
+## Limitations
+* Only the list of defined MODS tags listed in the MODS mapping are available to use.
+* New tags will have to be defined and programmed.
+
 ## Transformation Process:
 * An Excel file is sent to the service
 * The file is converted into an XML format
