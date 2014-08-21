@@ -12,11 +12,22 @@
   * `filename` is not mods but required for naming the transformations
 
 ## MODS Explained
-MODS is a schema for describing a resource such as a book, photograph, digital object or any number of items.
-Any particular xml file that adheres to the mods schema can be loaded into an online catalog or library that is capable of processing that file.
+MODS is a schema for describing a resource such as a book, photograph, digital object or any number of other items. Any particular xml file that adheres to the mods schema can be loaded into an online catalog or library that is capable of processing that file.
 ### MODS has rules
 * There are several top level elements.
   * Some can be repeated. ex `<titleInfo>`
   * Some cannot. ex `<originInfo>`
 * There are a number of rules in fact.
   * [MODS specifics](http://www.loc.gov/standards/mods/userguide/generalapp.html)
+
+## Spreadsheets
+* A poor way to document and catalog collections.
+* Good for data entry and require little training.
+
+## Transformations
+* This program does not use stylesheets.
+* Stylesheets are used to transform specific XML formats into another.
+* Since the input here is controlled we know what kind of XML to expect from any given Excel file.
+* The transformations here are done programmatically.
+* The variations of tags and their customization in MODS is far too expansive to be captured in a spreadsheet.
+
